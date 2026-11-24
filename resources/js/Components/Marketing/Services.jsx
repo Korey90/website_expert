@@ -111,7 +111,7 @@ export default function Services({ data }) {
                 <div className="flex items-center gap-1.5 mb-2">
                     <h3 className="font-semibold text-neutral-900 dark:text-white">{itemTitle}</h3>
                     {priceLabel && (
-                        <span className="text-xs text-brand-500 font-medium ml-auto shrink-0">{priceLabel}</span>
+                        <span className="text-xs text-brand-500 font-medium ml-auto shrink-0 hidden">{priceLabel}</span>
                     )}
                 </div>
                 <p className="text-sm text-neutral-500 dark:text-neutral-400">{itemBody}</p>

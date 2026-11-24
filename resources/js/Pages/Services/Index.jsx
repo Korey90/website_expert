@@ -106,7 +106,7 @@ export default function ServicesIndex({ locale: localeProp, items, auth }) {
                                     <div className="flex items-start justify-between gap-2 mb-2">
                                         <h2 className="font-semibold text-lg text-neutral-900 dark:text-white leading-snug">{title}</h2>
                                         {priceLabel && (
-                                            <span className="text-xs text-brand-500 font-semibold whitespace-nowrap mt-0.5 shrink-0">
+                                            <span className="text-xs text-brand-500 font-semibold whitespace-nowrap mt-0.5 shrink-0 hidden">
                                                 {locale === 'en' ? 'from ' : locale === 'pl' ? 'od ' : 'a partir de '}{priceLabel}
                                             </span>
                                         )}
